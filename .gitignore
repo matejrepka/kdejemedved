@@ -1,7 +1,6 @@
 node_modules/
 npm-debug.log*
 .env
-.env.example
 .DS_Store
 *.log
 .agents
@@ -9,7 +8,11 @@ npm-debug.log*
 
 .vercel
 .env*
+!.env.example
 .dev.vars*
 .wrangler/
 dist-worker/
 supabase/.temp/
+/.tmp/
+/tmp/
+/output/
