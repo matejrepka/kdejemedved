@@ -8,7 +8,7 @@ test("location replacement is private, ordered, repeatable and rolls back failed
   t.after(() => db.close());
   await db.exec("create role anon; create role authenticated; create role service_role bypassrls;");
   for (const name of ["supabase-schema.sql", "migration-006-news-incidents.sql"]) {
-    await db.exec(await readFile(new URL(`../docs/${name}`, import.meta.url), "utf8"));
+    await db.exec(await readFile(new URL(`../supabase/legacy/${name}`, import.meta.url), "utf8"));
   }
   const migration = await readFile(new URL("../supabase/migrations/20261106205315_atomic_news_warning_locations.sql", import.meta.url), "utf8");
   await db.exec(migration);

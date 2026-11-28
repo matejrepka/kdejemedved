@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import test from "node:test";
 import { readFile } from "node:fs/promises";
 
-const migrationUrl = new URL("../docs/migration-007-email-notifications.sql", import.meta.url);
+const migrationUrl = new URL("../supabase/legacy/migration-007-email-notifications.sql", import.meta.url);
 
 test("email migration backfills identities before installing durable delivery", async () => {
   const sql = await readFile(migrationUrl, "utf8");

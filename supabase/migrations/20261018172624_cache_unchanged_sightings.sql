@@ -1,4 +1,4 @@
--- Apply after docs/migration-011-public-snapshots-buckets.sql.
+-- Apply after supabase/legacy/migration-011-public-snapshots-buckets.sql.
 begin;
 
 -- Technical scrape timestamps alone do not change a sighting. Returning NULL

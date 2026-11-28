@@ -4,6 +4,10 @@ This project deploys both its Express backend and browser assets as one Worker.
 Uploading only `public/` creates a static site: `/api/status`, map tiles and
 database-backed endpoints will return 404 regardless of environment variables.
 
+For a separate deployment, configure your own Worker name, routes and domains in
+[`wrangler.jsonc`](../wrangler.jsonc). Prepare your database using the
+[Supabase setup guide](../supabase/README.md) before deploying.
+
 ## Update the existing Worker
 
 Before deploying the current backend or running the updated Node importer, apply
@@ -84,8 +88,8 @@ The Worker has no Cron Trigger or scheduled notification handler. Email delivery
 is paused in the application, including confirmations, moderation and feedback.
 Configured Telegram delivery remains event-driven. The independent GitHub workflow
 precomputes statistics and location pages as JSON stored in Supabase; public requests
-never build those reports. Apply migration 011 and seed the snapshot before deploying
-this version. See [precomputed-data.md](precomputed-data.md) for deployment order,
+never build those reports. Apply the [database migrations](../supabase/README.md) and
+seed the snapshot before deploying. See [precomputed-data.md](precomputed-data.md) for
 the background schedule, and explicit offline bucket maintenance.
 
 ## Local development
@@ -94,4 +98,5 @@ the background schedule, and explicit offline bucket maintenance.
 with the Worker build. Local `.env` or `.dev.vars` can supply development bindings;
 these files are ignored by Git. `npm run check:worker` uses isolated fake secrets,
 mock database and tile responses, and Cloudflare's local runtime. It never reads
-production `.env` values or sends messages to real subscribers.
+production `.env` values or sends messages to real subscribers. See the
+[development guide](development.md) for the full local setup.

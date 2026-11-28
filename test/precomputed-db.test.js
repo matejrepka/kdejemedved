@@ -10,9 +10,9 @@ test("snapshot publication and manual buckets are transactional and private", as
   for (const name of ["supabase-schema.sql", "migration-006-news-incidents.sql",
     "migration-007-email-notifications.sql", "migration-009-email-digests.sql",
     "migration-011-public-snapshots-buckets.sql"]) {
-    await db.exec(await readFile(new URL(`../docs/${name}`, import.meta.url), "utf8"));
+    await db.exec(await readFile(new URL(`../supabase/legacy/${name}`, import.meta.url), "utf8"));
   }
-  const migration = await readFile(new URL("../docs/migration-011-public-snapshots-buckets.sql", import.meta.url), "utf8");
+  const migration = await readFile(new URL("../supabase/legacy/migration-011-public-snapshots-buckets.sql", import.meta.url), "utf8");
   await db.exec(migration); // Safe to apply again without erasing links/history.
   const optimization = await readFile(new URL("../supabase/migrations/20261018172624_cache_unchanged_sightings.sql", import.meta.url), "utf8");
   await db.exec(optimization);

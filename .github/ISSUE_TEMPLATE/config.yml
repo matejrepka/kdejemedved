@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Nahlásiť výskyt medveďa
+    url: https://www.kdejemedved.sk/nahlas
+    about: Na pozorovania použite formulár s mapou.
+  - name: Bezpečnostné hlásenie
+    url: https://github.com/matejrepka/kdejemedved/security/advisories/new
+    about: Bezpečnostné problémy hláste súkromne.

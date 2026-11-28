@@ -8,8 +8,8 @@ písmen a slovenskú diakritiku s lokalitou, titulkom a popisom položky.
 ## Nasadenie
 
 1. V Supabase SQL Editore spustite celý súbor
-   `docs/migration-007-email-notifications.sql` a potom
-   `docs/migration-009-email-digests.sql`. Migrácia 007 najprv označí historické zdroje
+   [migráciu 007](../supabase/legacy/migration-007-email-notifications.sql) a neskôr
+   [migráciu 009](../supabase/legacy/migration-009-email-digests.sql) podľa [poradia migrácií](../supabase/README.md). Migrácia 007 najprv označí historické zdroje
    ako známe, takže prvý refresh nerozošle staré hlásenia. Staré nepotvrdené odbery zostanú
    neaktívne a používateľ musí formulár odoslať znova.
 2. V produkčnom prostredí nastavte:
