@@ -2,7 +2,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
 
-const migrationUrl = new URL("../docs/migration-006-news-incidents.sql", import.meta.url);
+const migrationUrl = new URL("../supabase/legacy/migration-006-news-incidents.sql", import.meta.url);
 
 test("migration 006 contains durable multi-location storage and balanced functions", async () => {
   const sql = await readFile(migrationUrl, "utf8");

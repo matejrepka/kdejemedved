@@ -1,0 +1,15 @@
+name: Chyba
+description: Nahláste problém s webom alebo lokálnym spustením.
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Čo sa stalo?
+      description: Pridajte URL alebo časť aplikácie, kroky na zopakovanie a očakávaný výsledok.
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Prostredie
+      description: Napríklad prehliadač a zariadenie alebo verzia Node.js a operačný systém.

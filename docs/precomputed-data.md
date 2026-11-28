@@ -10,8 +10,10 @@ adresár bez tiel záznamov alebo jednu lokalitu.
 
 ## Nasadenie
 
+Aktuálne poradie všetkých SQL súborov uvádza [databázový návod](../supabase/README.md).
+
 1. V správnom Supabase projekte spustite celý súbor
-   `docs/migration-011-public-snapshots-buckets.sql` po migráciách 001–010.
+   [migráciu 011](../supabase/legacy/migration-011-public-snapshots-buckets.sql) po migráciách 001–010.
    Migrácia zachová pôvodné záznamy, existujúce incidenty aj históriu odosielania.
    Nové tabuľky a RPC sú dostupné len serverovej `service_role`.
 2. Aplikujte aj `supabase/migrations/20261018172624_cache_unchanged_sightings.sql`.

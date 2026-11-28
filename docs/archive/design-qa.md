@@ -1,5 +1,7 @@
 # Warning scroll cue QA
 
+[Original screenshot and comparison files](https://github.com/matejrepka/kdejemedved/tree/b01372a3ccd11b2ac560fcb7946d75b96580baa1/output/design)
+
 Source visual: `output/design/warning-scroll-refined.png` (1487 × 1058 pixels).
 Implementation: `http://127.0.0.1:3002/?theme=light`.
 Desktop screenshot: `output/design/warning-scroll-desktop.jpg` (1473 × 1045 pixels; browser CSS viewport 1488 × 1056).

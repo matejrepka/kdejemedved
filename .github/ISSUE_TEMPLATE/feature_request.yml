@@ -1,0 +1,10 @@
+name: Návrh
+description: Navrhnite zlepšenie mapy alebo projektu.
+body:
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Čo by sa dalo zlepšiť?
+      description: Opíšte, čo chcete v aplikácii dosiahnuť a ako by vám zmena pomohla.
+    validations:
+      required: true

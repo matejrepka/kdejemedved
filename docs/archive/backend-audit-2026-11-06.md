@@ -94,7 +94,7 @@ zmenu poradia lokalít, vyprázdnenie zoznamu a zákaz spustenia pre `anon` a
 ### Poradie nasadenia druhej sady opráv
 
 1. V existujúcej Supabase databáze najprv spustiť celý obsah súboru
-   [`20261106205315_atomic_news_warning_locations.sql`](../supabase/migrations/20261106205315_atomic_news_warning_locations.sql).
+   [`20261106205315_atomic_news_warning_locations.sql`](../../supabase/migrations/20261106205315_atomic_news_warning_locations.sql).
    Vytvára súkromnú funkciu nad tabuľkami z migrácie 006; existujúce údaje nemení.
    Migráciu možno aplikovať opakovane a pôvodný backend ju nevyžaduje ani ňou nie je ovplyvnený.
 2. Až potom nasadiť nový Worker a Node importný proces, ktorý túto funkciu používa.

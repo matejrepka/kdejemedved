@@ -1,5 +1,5 @@
--- Run this once in the Supabase SQL editor, then run
--- docs/migration-006-news-incidents.sql for durable news incident grouping.
+-- Run this once in the Supabase SQL editor and follow the migration order
+-- documented in supabase/README.md.
 -- The app writes with SUPABASE_SERVICE_ROLE_KEY from the Node server only.
 
 create table if not exists public.tumedved_logs (

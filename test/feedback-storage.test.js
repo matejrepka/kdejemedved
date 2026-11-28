@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import test from "node:test";
 import { readFile } from "node:fs/promises";
 
-const migrationUrl = new URL("../docs/migration-010-feedback-submissions.sql", import.meta.url);
+const migrationUrl = new URL("../supabase/legacy/migration-010-feedback-submissions.sql", import.meta.url);
 const serverUrl = new URL("../server.js", import.meta.url);
 const adminUrl = new URL("../public/admin.html", import.meta.url);
 

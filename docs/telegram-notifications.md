@@ -16,8 +16,9 @@ database transaction.
 
 ## Setup
 
-1. Run `docs/migration-005-telegram-notifications.sql` and then
-   `docs/migration-008-priority-telegram.sql` in the Supabase SQL editor.
+1. Apply [migration 005](../supabase/legacy/migration-005-telegram-notifications.sql)
+   and [migration 008](../supabase/legacy/migration-008-priority-telegram.sql) in the
+   Supabase SQL editor as part of the [database setup](../supabase/README.md).
 2. Open Telegram's verified `@BotFather`, use `/newbot`, and store the issued token
    directly in the deployment secret store. Do not paste it into source files, task
    messages, screenshots, or committed shell commands.
